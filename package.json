@@ -1,0 +1,10 @@
+{
+  "name": "busy-bees-academy-kingfisher",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/serve.cjs",
+    "build": "node scripts/build.cjs",
+    "preview": "node scripts/serve.cjs dist"
+  }
+}
